@@ -1,0 +1,20 @@
+# Model lab (research only; nothing here ships in the app).
+# Python 3.11 on Apple Silicon. Install inside model-lab/.venv.
+numpy>=1.26
+scipy>=1.11
+soundfile>=0.12
+psutil>=5.9
+pytest>=8
+
+# Evaluation models (all run locally)
+torch>=2.3            # MPS backend on Apple Silicon
+torchaudio>=2.3
+openai-whisper        # ASR for WER (MIT)
+speechbrain>=1.0      # ECAPA speaker verification (Apache-2.0)
+transformers>=4.40    # WavLM x-vector speaker verification
+
+# Runtime candidates for later export tests
+onnxruntime>=1.18     # includes CoreML execution provider on macOS
+
+# Each candidate's own requirements are installed from its cloned repo;
+# see candidates/README.md. Use one venv per candidate if they conflict.

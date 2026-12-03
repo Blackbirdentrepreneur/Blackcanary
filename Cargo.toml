@@ -1,0 +1,47 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/bc-audio-capture",
+    "crates/bc-audio-pipeline",
+    "crates/bc-anonymizer",
+    "crates/bc-audio-output",
+    "crates/bc-device-manager",
+    "crates/bc-privacy-controller",
+    "crates/bc-ipc",
+    "crates/bc-model-manifest",
+    "crates/bc-engine",
+]
+# The Tauri app is built separately (see apps/desktop) so core CI stays fast
+# and the real-time engine never depends on UI crates.
+exclude = ["apps/desktop/src-tauri"]
+
+[workspace.package]
+version = "0.0.1"
+edition = "2021"
+rust-version = "1.80"
+license = "AGPL-3.0-only"
+repository = "https://github.com/Blackbirdentrepreneur/Blackcanary"
+publish = false
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+hex = "0.4"
+
+bc-audio-capture = { path = "crates/bc-audio-capture" }
+bc-audio-pipeline = { path = "crates/bc-audio-pipeline" }
+bc-anonymizer = { path = "crates/bc-anonymizer" }
+bc-audio-output = { path = "crates/bc-audio-output" }
+bc-device-manager = { path = "crates/bc-device-manager" }
+bc-privacy-controller = { path = "crates/bc-privacy-controller" }
+bc-ipc = { path = "crates/bc-ipc" }
+bc-model-manifest = { path = "crates/bc-model-manifest" }
+
+[workspace.lints.rust]
+unsafe_code = "deny"
+missing_debug_implementations = "warn"
+
+[workspace.lints.clippy]
+unwrap_used = "warn"
+expect_used = "warn"

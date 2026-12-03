@@ -1,0 +1,20 @@
+[package]
+name = "blackcanary-app"
+version = "0.0.1"
+edition = "2021"
+rust-version = "1.80"
+license = "AGPL-3.0-only"
+publish = false
+
+[lib]
+name = "blackcanary_app_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+bc-ipc = { path = "../../../crates/bc-ipc" }

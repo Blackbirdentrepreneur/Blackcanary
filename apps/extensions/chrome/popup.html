@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Black Canary</title>
+    <style>
+      body { font: 13px system-ui, sans-serif; width: 280px; margin: 12px; }
+      #status { font-weight: 600; padding: 6px 8px; border-radius: 6px; background: #eee; }
+      #status[data-state="protected_verified"] { background: #d7f5dd; }
+      #status[data-state="ready_select_mic"], #status[data-state="unverified"] { background: #fff2c6; }
+      #status[data-state="not_protected"], #status[data-state="not_detected"] { background: #fbd9d9; }
+      p.note { color: #555; font-size: 11px; }
+    </style>
+  </head>
+  <body>
+    <h1 style="font-size:15px;margin:0 0 8px">Black Canary</h1>
+    <div id="status">Checking…</div>
+    <p id="help"></p>
+    <button id="open-settings">Open desktop settings</button>
+    <p class="note">Black Canary changes your voice on this device. Sites still receive your words and may keep transformed audio and transcripts.</p>
+    <script type="module" src="dist/chrome/src/popup.js"></script>
+  </body>
+</html>

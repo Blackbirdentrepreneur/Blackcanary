@@ -1,0 +1,18 @@
+[package]
+name = "bc-engine"
+description = "blackcanary-engine: real-time engine process"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "blackcanary-engine"
+path = "src/main.rs"
+
+[dependencies]
+bc-privacy-controller.workspace = true
+
+[lints]
+workspace = true

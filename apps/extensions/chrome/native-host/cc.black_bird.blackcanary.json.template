@@ -1,0 +1,7 @@
+{
+  "name": "cc.black_bird.blackcanary",
+  "description": "Black Canary native messaging host",
+  "path": "/Applications/Black Canary.app/Contents/MacOS/blackcanary-chrome-host",
+  "type": "stdio",
+  "allowed_origins": ["chrome-extension://__OFFICIAL_EXTENSION_ID__/"]
+}

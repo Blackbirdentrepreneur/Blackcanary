@@ -1,0 +1,3 @@
+utt_id,speaker_id,path,transcript,language,condition,mic,consent_ref
+ls-1089-0001,ls-1089,librispeech/test-clean/1089/134686/1089-134686-0000.flac,he hoped there would be stew for dinner turnips and carrots and bruised potatoes and fat mutton pieces to be ladled out in thick peppered flour fattened sauce,en,clean,studio,LibriSpeech CC-BY-4.0
+own-a01-0001,own-a01,own/a01/0001.wav,hola esta es una prueba de anonimizacion de voz,es,noisy,macbook-builtin,consent-2026-0001

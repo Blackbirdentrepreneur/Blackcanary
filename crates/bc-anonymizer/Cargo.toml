@@ -1,0 +1,15 @@
+[package]
+name = "bc-anonymizer"
+description = "Anonymization engine contract and fail-closed runner"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+bc-audio-pipeline.workspace = true
+bc-privacy-controller.workspace = true
+
+[lints]
+workspace = true

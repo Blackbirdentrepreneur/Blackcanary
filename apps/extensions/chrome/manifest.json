@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Black Canary",
+  "version": "0.0.1",
+  "description": "Companion for the Black Canary desktop app: protection status and microphone setup.",
+  "minimum_chrome_version": "116",
+  "permissions": ["nativeMessaging", "storage"],
+  "background": {
+    "service_worker": "dist/chrome/src/service-worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Black Canary",
+    "default_popup": "popup.html"
+  }
+}
